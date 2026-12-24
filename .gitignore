@@ -1,0 +1,7 @@
+data/
+outputs/
+outputs_sample/
+tests/sample_data/
+__pycache__/
+*.db
+.venv/
